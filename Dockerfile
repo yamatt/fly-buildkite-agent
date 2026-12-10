@@ -1,4 +1,4 @@
 # 4.3.0-ubuntu-26.04
-FROM ghcr.io/buildkite/agent@sha256:c22e1f997f7d76a454085acdc005de1fdf52497501e19ae95726b95cf57cfb01
+FROM ghcr.io/buildkite/agent@sha256:5a380cf2d52c7d0cf56ad940729076823d89ba3d4ab20f59e612a5f2db7c6917
 
 CMD ["start"]
